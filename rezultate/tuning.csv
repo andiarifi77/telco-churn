@@ -1,0 +1,7 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'model__max_features': 'sqrt', 'model__min_samples_leaf': 1}",0.9825948162341669,0.0048766559904611945,1
+"{'model__max_features': 'sqrt', 'model__min_samples_leaf': 2}",0.982499044229003,0.006025724598965396,2
+"{'model__max_features': 'sqrt', 'model__min_samples_leaf': 4}",0.9808405400640414,0.005266912249008125,3
+"{'model__max_features': 0.75, 'model__min_samples_leaf': 1}",0.9791959752201432,0.008775361489257439,4
+"{'model__max_features': 0.75, 'model__min_samples_leaf': 2}",0.9788817235030944,0.010064173321661422,5
+"{'model__max_features': 0.75, 'model__min_samples_leaf': 4}",0.977770623405533,0.010063270355080207,6
