@@ -1,0 +1,16 @@
+measure,value
+rows,3150
+features,11
+missing,0
+duplicate_rows,300
+churn,495
+k,2
+silhouette,0.30809197700822355
+ARI,-0.07709094598657497
+train,2517
+test,633
+churn_train,395
+churn_test,100
+unique_profiles,2836
+winner_cv,Random Forest
+best_grid_cv_auc,0.9825948162341669
