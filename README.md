@@ -22,3 +22,17 @@ Në fund të analizës, skripti shfaq dy figurat e raportit dhe i ruan si [ankes
 ## Burimi i të dhënave
 
 *Iranian Churn* (2020), UCI Machine Learning Repository. Skedari `Customer Churn.csv` shpërndahet siç është marrë nga UCI. Normalizimi i emrave të kolonave dhe përzgjedhja e veçorive bëhen në memorie. [Burimi dhe citimi](https://doi.org/10.24432/C5JW3Z) · [Licenca CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## Struktura e projektit
+
+- `analiza_churn.py` – kodi kryesor i analizës.
+- `Customer Churn.csv` – dataset-i origjinal.
+- `requirements.txt` – bibliotekat e nevojshme për ekzekutim.
+- `rezultate/` – rezultatet e analizës në format CSV dhe figurat e gjeneruara.
+
+## Rezultatet
+
+Dosja `rezultate/` përmban rezultatet e klasifikimit, grupimit, validimit dhe testimit të modeleve, si dhe figurat përkatëse të analizës.
+
+Të gjitha rezultatet gjenerohen nga skripti `analiza_churn.py`.
+
